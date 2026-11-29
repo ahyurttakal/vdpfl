@@ -1,0 +1,219 @@
+{
+ "sysinfo": {
+  "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35",
+  "python": "3.13.11",
+  "numpy": "2.5.4",
+  "machine": "x86_64",
+  "logical_cpus": 16,
+  "omp_threads": 16,
+  "cpu": "AMD Ryzen Threadripper PRO 7955WX 16-Cores",
+  "ram_gib": 125.0
+ },
+ "args": {
+  "exp": "e4",
+  "d": [
+   1970
+  ],
+  "reps": 3,
+  "n": 100,
+  "n_sim": 3,
+  "trials": 1000,
+  "workers": 15,
+  "deviations": null,
+  "out": "results"
+ },
+ "seconds": 3318.015635728836,
+ "results": {
+  "d": 1970,
+  "n_sim": 3,
+  "results": {
+   "honest": {
+    "trials": 1000,
+    "rejected": 0,
+    "checks": {
+     "None": 1000
+    },
+    "wrong_client": 0,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.003826898586390522,
+    "predicted": "$\\le 10^{-8}$"
+   },
+   "dense_nu2": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "norm_update": 1000
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "$\\ge 0.994$"
+   },
+   "dense_nu1.5": {
+    "trials": 1000,
+    "rejected": 770,
+    "checks": {
+     "norm_update": 770,
+     "None": 230
+    },
+    "wrong_client": 0,
+    "rate": 0.77,
+    "lo": 0.7429127286442809,
+    "hi": 0.7950207461190684,
+    "predicted": "0.771 ($\\chi^2$, dense)"
+   },
+   "sparse_tight": {
+    "trials": 1000,
+    "rejected": 362,
+    "checks": {
+     "None": 638,
+     "norm_update": 362
+    },
+    "wrong_client": 0,
+    "rate": 0.362,
+    "lo": 0.3327938877472058,
+    "hi": 0.392262336262638,
+    "predicted": "$\\le 1/2$ (Thm. 2(c))"
+   },
+   "field": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "norm_update": 1000
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "$\\ge 1 - 2^{-128}$"
+   },
+   "zero_cand": {
+    "trials": 1000,
+    "rejected": 875,
+    "checks": {
+     "opening": 875,
+     "None": 125
+    },
+    "wrong_client": 0,
+    "rate": 0.875,
+    "lo": 0.8530557319763017,
+    "hi": 0.8940740940839056,
+    "predicted": "0.875"
+   },
+   "cancel_cand": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "opening": 868,
+     "norm_noise": 132
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "$\\ge 0.9998$ (audit, then noise check)"
+   },
+   "cancel_dir": {
+    "trials": 1000,
+    "rejected": 874,
+    "checks": {
+     "opening": 874,
+     "None": 126
+    },
+    "wrong_client": 0,
+    "rate": 0.874,
+    "lo": 0.8519900644290521,
+    "hi": 0.8931474154283279,
+    "predicted": "0.875"
+   },
+   "two_incons": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "opening": 1000
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "1"
+   },
+   "scaled_cand": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "opening": 876,
+     "norm_noise": 124
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "1 (audit or noise check)"
+   },
+   "seed_swap1": {
+    "trials": 1000,
+    "rejected": 871,
+    "checks": {
+     "None": 129,
+     "opening": 871
+    },
+    "wrong_client": 0,
+    "rate": 0.871,
+    "lo": 0.8487955562840396,
+    "hi": 0.8903648849648588,
+    "predicted": "0.875"
+   },
+   "seed_swap2": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "opening": 1000
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "1"
+   },
+   "subst_v": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "binding": 1000
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "$\\ge 1 - Q\\,2^{-128}$"
+   },
+   "wrong_selfmask": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "self_mask": 1000
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "1"
+   },
+   "double_reg": {
+    "trials": 1000,
+    "rejected": 1000,
+    "checks": {
+     "registration": 1000
+    },
+    "wrong_client": 0,
+    "rate": 1.0,
+    "lo": 0.9961731014136095,
+    "hi": 1.0,
+    "predicted": "1"
+   }
+  }
+ }
+}

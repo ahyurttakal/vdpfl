@@ -1,0 +1,10 @@
+{
+ "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35",
+ "python": "3.13.11",
+ "numpy": "2.5.4",
+ "machine": "x86_64",
+ "logical_cpus": 16,
+ "omp_threads": 16,
+ "cpu": "AMD Ryzen Threadripper PRO 7955WX 16-Cores",
+ "ram_gib": 125.0
+}

@@ -1,0 +1,6 @@
+# Core: analysis (Tables 2-11, Figures 1-3), protocol implementation and cost/attack experiments.
+# Tested with Python 3.13, numpy 2.5, scipy 1.18, matplotlib 3.11. A C compiler (gcc or clang) is
+# also required: vdpfl/native is compiled automatically on first import.
+numpy>=1.22
+scipy>=1.9
+matplotlib>=3.5

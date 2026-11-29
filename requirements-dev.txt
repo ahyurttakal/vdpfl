@@ -1,0 +1,4 @@
+# Test suite. cryptography supplies the reference ChaCha20 used in one test (skipped if absent).
+-r requirements.txt
+pytest>=7
+cryptography>=41

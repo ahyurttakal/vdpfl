@@ -1,0 +1,17 @@
+{
+ "rows": [
+  {
+   "R": 50,
+   "eps_nominal": 8.0,
+   "n": 100,
+   "f": 10,
+   "z": 5.0283614995311074,
+   "eps_attack_exact": 8.47943738982642,
+   "eps_attack_lower_bound": 8.478483635165713,
+   "eps_honest_only": 8.489117594500211,
+   "eps_theorem6_nonsharing": 8.018582441003737,
+   "per_client_sd_over_delta": 0.5028361499531108,
+   "p_update_fits": 0.9532678151392295
+  }
+ ]
+}

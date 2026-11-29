@@ -1,0 +1,5 @@
+# Utility experiment (Table 11): federated training on Fashion-MNIST and CIFAR-10.
+# Tested with torch 2.15 and torchvision 0.29; install the CUDA build of torch for GPU runs.
+-r requirements.txt
+torch>=2.0
+torchvision>=0.15

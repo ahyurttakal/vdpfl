@@ -1,0 +1,496 @@
+{
+ "sysinfo": {
+  "platform": "Linux-6.8.0-90-generic-x86_64-with-glibc2.35",
+  "python": "3.13.11",
+  "numpy": "2.5.4",
+  "machine": "x86_64",
+  "logical_cpus": 16,
+  "omp_threads": 16,
+  "cpu": "AMD Ryzen Threadripper PRO 7955WX 16-Cores",
+  "ram_gib": 125.0
+ },
+ "args": {
+  "exp": "e2",
+  "d": [
+   46826
+  ],
+  "reps": 3,
+  "n": 100,
+  "n_sim": 3,
+  "trials": 200,
+  "workers": 15,
+  "deviations": null,
+  "out": "results"
+ },
+ "seconds": 117.9990746974945,
+ "results": [
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 3.927741323990631,
+   "client": {
+    "pairwise_masks": 0.11814960799529217,
+    "commit_update_masks": 0.3477179299952695,
+    "candidates": 0.11878422199515626,
+    "norm_prove": 0.13966057299694512,
+    "audit_open": 1.2620002962648869e-06,
+    "binding_prove": 0.08430591599608306
+   },
+   "verifier": {
+    "decode": 0.1031137849931838,
+    "norm_verify": 0.1310719000030076,
+    "audit_verify": 3.52600181940943e-06,
+    "binding_verify": 0.13480694899044465,
+    "mask_share": 0.021822272989084013,
+    "unmask_verify": 0.09593905899964739
+   },
+   "mask_product": 7.090800500009209e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498464,
+    "candidates": 1498432,
+    "responses": 646688,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 1,
+   "A": 0,
+   "rep": 0,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 3.8856306789966766,
+   "client": {
+    "pairwise_masks": 0.0882425849995343,
+    "commit_update_masks": 0.34903148500598036,
+    "candidates": 0.12493214099959005,
+    "norm_prove": 0.14253514300798997,
+    "audit_open": 1.1719967005774379e-06,
+    "binding_prove": 0.08138029900146648
+   },
+   "verifier": {
+    "decode": 0.10680060999584384,
+    "norm_verify": 0.12863818599726073,
+    "audit_verify": 4.196001100353897e-06,
+    "binding_verify": 0.13459023600444198,
+    "mask_share": 0.022551611007656902,
+    "unmask_verify": 0.09296092198928818
+   },
+   "mask_product": 4.01519937440753e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498464,
+    "candidates": 1498432,
+    "responses": 646688,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 1,
+   "A": 0,
+   "rep": 1,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 3.8412676399893826,
+   "client": {
+    "pairwise_masks": 0.07662812899798155,
+    "commit_update_masks": 0.347647152011632,
+    "candidates": 0.11652526700345334,
+    "norm_prove": 0.15066721600305755,
+    "audit_open": 1.2020027497783303e-06,
+    "binding_prove": 0.08406426500005182
+   },
+   "verifier": {
+    "decode": 0.10126937599852681,
+    "norm_verify": 0.12181008300103713,
+    "audit_verify": 4.155997885391116e-06,
+    "binding_verify": 0.1377831940044416,
+    "mask_share": 0.021962777987937443,
+    "unmask_verify": 0.09125266098999418
+   },
+   "mask_product": 4.4006999814882874e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498464,
+    "candidates": 1498432,
+    "responses": 646688,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 1,
+   "A": 0,
+   "rep": 2,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 9.44092961899878,
+   "client": {
+    "pairwise_masks": 0.10626969499571715,
+    "commit_update_masks": 0.35600660400814377,
+    "candidates": 0.9829765339964069,
+    "norm_prove": 0.32946572299988475,
+    "audit_open": 3.1949894037097692e-06,
+    "binding_prove": 0.0899646460020449
+   },
+   "verifier": {
+    "decode": 0.18184774401015602,
+    "norm_verify": 0.29417953800293617,
+    "audit_verify": 0.5009464540053159,
+    "binding_verify": 0.18870661499386188,
+    "mask_share": 0.027837600006023422,
+    "unmask_verify": 0.09861580500728451
+   },
+   "mask_product": 5.3441995987668633e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498688,
+    "candidates": 11987456,
+    "responses": 1468416,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 272347393,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 8,
+   "A": 4,
+   "rep": 0,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 9.374742796004284,
+   "client": {
+    "pairwise_masks": 0.1012734220130369,
+    "commit_update_masks": 0.35170675900008064,
+    "candidates": 0.9851887569966493,
+    "norm_prove": 0.3162630009901477,
+    "audit_open": 2.244007191620767e-06,
+    "binding_prove": 0.09154694300377741
+   },
+   "verifier": {
+    "decode": 0.1697392200003378,
+    "norm_verify": 0.27576820699323434,
+    "audit_verify": 0.48733207100303844,
+    "binding_verify": 0.19320319099642802,
+    "mask_share": 0.02326102899678517,
+    "unmask_verify": 0.09711863799020648
+   },
+   "mask_product": 3.220001235604286e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498688,
+    "candidates": 11987456,
+    "responses": 1468416,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 272347393,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 8,
+   "A": 4,
+   "rep": 1,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 9.339209031997598,
+   "client": {
+    "pairwise_masks": 0.08823872799985111,
+    "commit_update_masks": 0.34467643400421366,
+    "candidates": 0.974658011997235,
+    "norm_prove": 0.31875380100973416,
+    "audit_open": 2.8950016712769866e-06,
+    "binding_prove": 0.06975905199942645
+   },
+   "verifier": {
+    "decode": 0.17995896699721925,
+    "norm_verify": 0.2862681819970021,
+    "audit_verify": 0.4917602930072462,
+    "binding_verify": 0.19286503200419247,
+    "mask_share": 0.024048767998465337,
+    "unmask_verify": 0.09892422799021006
+   },
+   "mask_product": 5.982199218124151e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498688,
+    "candidates": 11987456,
+    "responses": 1468416,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 272347393,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 8,
+   "A": 4,
+   "rep": 2,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 9.927032633000636,
+   "client": {
+    "pairwise_masks": 0.11624128000403289,
+    "commit_update_masks": 0.35157310200156644,
+    "candidates": 0.9869419230089989,
+    "norm_prove": 0.2967352679988835,
+    "audit_open": 2.8439972084015608e-06,
+    "binding_prove": 0.06710013399424497
+   },
+   "verifier": {
+    "decode": 0.10076142600155436,
+    "norm_verify": 0.2563829819991952,
+    "audit_verify": 0.869976702000713,
+    "binding_verify": 0.13081062800483778,
+    "mask_share": 0.02098303599632345,
+    "unmask_verify": 0.0967400379886385
+   },
+   "mask_product": 5.267099186312407e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498688,
+    "candidates": 11987456,
+    "responses": 1468656,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 8,
+   "A": 7,
+   "rep": 0,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 9.908714825010975,
+   "client": {
+    "pairwise_masks": 0.09728208900196478,
+    "commit_update_masks": 0.34980474899930414,
+    "candidates": 0.986808978006593,
+    "norm_prove": 0.29574525900534354,
+    "audit_open": 3.2149982871487737e-06,
+    "binding_prove": 0.0881929479946848
+   },
+   "verifier": {
+    "decode": 0.10148933199525345,
+    "norm_verify": 0.22594766700058244,
+    "audit_verify": 0.854545951995533,
+    "binding_verify": 0.13322933799645398,
+    "mask_share": 0.02485639699443709,
+    "unmask_verify": 0.09926531100063585
+   },
+   "mask_product": 3.2759999157860875e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498688,
+    "candidates": 11987456,
+    "responses": 1468656,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 8,
+   "A": 7,
+   "rep": 1,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 9.924049698005547,
+   "client": {
+    "pairwise_masks": 0.10088328299752902,
+    "commit_update_masks": 0.34565802801807877,
+    "candidates": 0.9889457749959547,
+    "norm_prove": 0.26754043500113767,
+    "audit_open": 3.52600181940943e-06,
+    "binding_prove": 0.09184774299501441
+   },
+   "verifier": {
+    "decode": 0.10030123000615276,
+    "norm_verify": 0.25698131798708346,
+    "audit_verify": 0.8449691519927001,
+    "binding_verify": 0.13482708900119178,
+    "mask_share": 0.025754424001206644,
+    "unmask_verify": 0.09828354699129704
+   },
+   "mask_product": 4.492899461183697e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498688,
+    "candidates": 11987456,
+    "responses": 1468656,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 8,
+   "A": 7,
+   "rep": 2,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 15.90870788700704,
+   "client": {
+    "pairwise_masks": 0.10140114900423214,
+    "commit_update_masks": 0.35425885100266896,
+    "candidates": 1.969319424009882,
+    "norm_prove": 0.29894704501202796,
+    "audit_open": 4.045999958179891e-06,
+    "binding_prove": 0.08631560399953742
+   },
+   "verifier": {
+    "decode": 0.10563299799105152,
+    "norm_verify": 0.2637614230043255,
+    "audit_verify": 1.8242495930026053,
+    "binding_verify": 0.132635437999852,
+    "mask_share": 0.020268959997338243,
+    "unmask_verify": 0.10225927300052717
+   },
+   "mask_product": 3.6505007301457226e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498944,
+    "candidates": 23974912,
+    "responses": 1469296,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 16,
+   "A": 15,
+   "rep": 0,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 15.890346040003351,
+   "client": {
+    "pairwise_masks": 0.10254766499565449,
+    "commit_update_masks": 0.33618191599089187,
+    "candidates": 1.9750614750082605,
+    "norm_prove": 0.2980778509954689,
+    "audit_open": 4.8579968279227614e-06,
+    "binding_prove": 0.08999919799680356
+   },
+   "verifier": {
+    "decode": 0.10531837899179664,
+    "norm_verify": 0.2214026349975029,
+    "audit_verify": 1.8289537350065075,
+    "binding_verify": 0.1405638709984487,
+    "mask_share": 0.021908200011239387,
+    "unmask_verify": 0.09628690998943057
+   },
+   "mask_product": 3.298099909443408e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498944,
+    "candidates": 23974912,
+    "responses": 1469296,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 16,
+   "A": 15,
+   "rep": 1,
+   "n": 100
+  },
+  {
+   "released": true,
+   "check": null,
+   "failed": null,
+   "wall": 15.898218943009852,
+   "client": {
+    "pairwise_masks": 0.10223787299764808,
+    "commit_update_masks": 0.35304656201333273,
+    "candidates": 1.9682536740001524,
+    "norm_prove": 0.2940108749899082,
+    "audit_open": 7.941998774185777e-06,
+    "binding_prove": 0.08697328000562266
+   },
+   "verifier": {
+    "decode": 0.10728434899647254,
+    "norm_verify": 0.2440505450067576,
+    "audit_verify": 1.8340342800074723,
+    "binding_verify": 0.12668392500199843,
+    "mask_share": 0.026975943997967988,
+    "unmask_verify": 0.09672153599967714
+   },
+   "mask_product": 3.7067002267576754e-05,
+   "bytes": {
+    "setup": 2996896,
+    "register": 1498944,
+    "candidates": 23974912,
+    "responses": 1469296,
+    "submit": 1498496,
+    "unmask": 32
+   },
+   "npeers": 2,
+   "sigma2": 1089389570,
+   "nbits_update": null,
+   "d": 46826,
+   "M": 16,
+   "A": 15,
+   "rep": 2,
+   "n": 100
+  }
+ ]
+}
