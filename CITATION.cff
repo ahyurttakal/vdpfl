@@ -5,11 +5,11 @@ type: software
 license: MIT
 authors:
   - name: "AUTHOR NAMES"          # TODO: fill in
-repository-code: "https://github.com/OWNER/vdpfl-noise-audit"   # TODO: fill in
+repository-code: "https://github.com/ahyurttakal/vdpfl"
 preferred-citation:
   type: article
   title: "Auditing client noise in distributed differential privacy: Cut-and-choose verification with exclusion for secure federated aggregation"
   authors:
     - name: "AUTHOR NAMES"        # TODO: fill in
   journal: "Future Generation Computer Systems"
-  year: 2026                      # TODO: update on publication
+  year: 2027                    
