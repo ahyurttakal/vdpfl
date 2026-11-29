@@ -3,7 +3,7 @@
 Code and data for the article
 
 > **Auditing client noise in distributed differential privacy: Cut-and-choose verification with exclusion for secure federated aggregation.**
-> AUTHOR NAMES. *Future Generation Computer Systems*, 2026 (submitted).
+
 
 The repository contains
 
