@@ -4,12 +4,11 @@ title: "vdpfl-noise-audit: code and data for 'Auditing client noise in distribut
 type: software
 license: MIT
 authors:
-  - name: "AUTHOR NAMES"          # TODO: fill in
+  - name: "Ahmet Haşim Yurttakal"         
 repository-code: "https://github.com/ahyurttakal/vdpfl"
 preferred-citation:
   type: article
   title: "Auditing client noise in distributed differential privacy: Cut-and-choose verification with exclusion for secure federated aggregation"
   authors:
-    - name: "AUTHOR NAMES"        # TODO: fill in
-  journal: "Future Generation Computer Systems"
+    - name: "Ahmet Haşim Yurttakal"        
   year: 2027                    
